@@ -6,7 +6,7 @@ The site's navigation and footer are drawn by JavaScript; every page also carrie
 
 ## Case studies
 
-- [Camp Fearless](https://ayubleon.vercel.app/camp-fearless): Registration and camp-day software for Mavuno Church's youth camp. Lead product designer and product owner, Aug 2026 to present; live in use.
+- [Camp Fearless](https://ayubleon.vercel.app/camp-fearless): Registration and camp-day software for Mavuno Church's youth camp. Lead product designer and product owner, Aug to Dec 2026; ran the December 2026 camp with 857 registrations and no paper forms.
 - [BuzzIQ](https://ayubleon.vercel.app/buzziq): TikTok Shop intelligence platform for IGNITEAMZ, a US-based creator commerce company. Sole product designer, Sep 2025 to 2026; 550+ screens across mobile, tablet and web.
 - [Danadana](https://ayubleon.vercel.app/danadana): A crash betting game licensed to gambling operators, built with player-protection safeguards from the start. Product designer, 2024 to 2025.
 - [Component System for Production](https://ayubleon.vercel.app/building-a-shadcn-system-from-scratch): A 30-component shadcn-based system with 400+ variants, built from scratch and shipped into a live product. 2024 to present.

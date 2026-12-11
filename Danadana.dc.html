@@ -20,15 +20,6 @@
 <meta name="twitter:image" content="https://ayubleon.vercel.app/images/work-danadana-cover.png">
 <style>html, body { background: #FDFBF8; margin: 0; }
   @view-transition { navigation: auto; }
-  /* Playfair Display italic, self-hosted for the case-study pull quotes.
-     Self-hosted because the Google Fonts copy strips the italic's
-     discretionary ligatures (the connected swashes the quotes switch on with
-     'dlig'); this file keeps the full glyph set. Declared on every page, not
-     only the case studies: the project popup injects a case study's body
-     into whichever page opened it, without that page's own <head>, so the
-     face has to be registered wherever the popup can open. Not Instrument
-     Serif: Ayub replaced it on purpose as an AI-site giveaway */
-  @font-face { font-family: 'Playfair Display'; font-style: italic; font-weight: 100 900; font-display: block; src: url('fonts/playfair-display-italic-variable.woff2') format('woff2-variations'); }
   [data-settle-veil] { position: fixed; inset: 0; z-index: 9999; background: #FDFBF8; opacity: 1; transition: opacity .35s ease; }
 </style>
 <!-- the settle veil is opaque black until shared.js fades it, so anything
@@ -290,7 +281,7 @@
         <p class="case-body-text">Research done up front meant design decisions were grounded in actual gambling psychology, not assumptions.</p>
         <p class="case-body-text">A tight, close-knit team let ideas move from whiteboard to build fast, with real problems (like chat spam) solved before launch instead of after.</p>
         <p class="case-body-text">It's now being pitched to gambling operators for licensing.</p>
-        <p style="margin: 24px 0 0; font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: 500; font-size: clamp(1.35rem, 2.2vw, 1.944rem); line-height: 1.35; letter-spacing: -0.01em; color: #0A84FF; font-feature-settings: 'dlig' 1; text-wrap: pretty;">I don't work there day to day anymore, but the directors still bring me in as they close their first operator deals and get ready for rollout.</p>
+        <p style="margin: 24px 0 0; font-family: Poppins, Helvetica, sans-serif; font-weight: 500; font-size: clamp(1.25rem, 2vw, 1.625rem); line-height: 1.45; letter-spacing: -0.025em; color: #0A84FF; text-wrap: pretty;">I don't work there day to day anymore, but the directors still bring me in as they close their first operator deals and get ready for rollout.</p>
       </div>
     </div>
   </section>
